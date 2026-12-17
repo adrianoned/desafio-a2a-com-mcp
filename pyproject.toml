@@ -1,0 +1,18 @@
+[project]
+name = "a-ponte"
+version = "1.0.0"
+description = "A Ponte: um agente A2A com MCP por dentro"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.3.0",
+    "pydantic==2.14.4",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Não há pacote Python para instalar: este projeto é só dois processos
+# (servidor-mcp/server.py e agente/agent.py) + dependências travadas.
+packages = []
